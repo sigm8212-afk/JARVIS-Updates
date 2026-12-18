@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "packageName": "com.jarvis.voice",
-  "versionCode": 8,
-  "versionName": "1.2.5",
+  "versionCode": 9,
+  "versionName": "1.3.0",
   "minSdk": 26,
-  "sizeBytes": 1395887,
-  "sha256": "9f8372ffc63f7302fcc48871ce5026a6e7f3ee5ee38e564a9adb8cebec65abd1",
-  "releaseNotes": "First JARVIS Online Update - V1.2.5\n",
-  "apkUrl": "https://github.com/sigm8212-afk/JARVIS-Updates/releases/download/jarvis-8/JARVIS.apk",
+  "sizeBytes": 1402595,
+  "sha256": "e1090dd1aef98bf2fbf927a6fab8c6e4a72480e98dd312582a0d445dd7bfa96c",
+  "releaseNotes": "JARVIS V1.3.0 — Phone Control Phase 1: launch apps, flashlight, volume, battery. Voice, memory and online update retained.\n",
+  "apkUrl": "https://github.com/sigm8212-afk/JARVIS-Updates/releases/download/jarvis-9/JARVIS.apk",
   "signerSha256": [
     "23a680fa3b644a3795700894a4a4f25b09736699b806cdc77928efbde7e8a819"
   ]
