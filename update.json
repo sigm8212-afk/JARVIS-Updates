@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "packageName": "com.jarvis.voice",
-  "versionCode": 13,
-  "versionName": "1.3.4",
+  "versionCode": 14,
+  "versionName": "1.4.0",
   "minSdk": 26,
-  "sizeBytes": 1416503,
-  "sha256": "87b54cec4c887d4e018b617649b1bade0dc8efd4b69069f84375eeb1e5694ff7",
-  "releaseNotes": "JARVIS V1.3.4 — Master Voice: Gemini server VAD first, continuous full-duplex microphone streaming, server-confirmed interruption and stale audio rejection, natural pauses, safer Stop/Start, automatic compatibility fallback. Existing personal memory, identity, flashlight, permissions, signing and updater preserved. Device test required.\n",
-  "apkUrl": "https://github.com/sigm8212-afk/JARVIS-Updates/releases/download/jarvis-13/JARVIS.apk",
+  "sizeBytes": 1428883,
+  "sha256": "6540a627358a2772229193b89aa8d83ca400bea0c1c919e531f003cd8fa98724",
+  "releaseNotes": "JARVIS V1.4.0 — Advanced Phone Control: contact lookup, confirmation-based dialer/SMS drafts, alarm/timer, public notification summaries with separate opt-in, allowlisted settings and app info, expanded Permission Center. Master Voice engine source byte-identical. Device tests required.\n",
+  "apkUrl": "https://github.com/sigm8212-afk/JARVIS-Updates/releases/download/jarvis-14/JARVIS.apk",
   "signerSha256": [
     "23a680fa3b644a3795700894a4a4f25b09736699b806cdc77928efbde7e8a819"
   ]
