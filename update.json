@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "packageName": "com.jarvis.voice",
-  "versionCode": 12,
-  "versionName": "1.3.3",
+  "versionCode": 13,
+  "versionName": "1.3.4",
   "minSdk": 26,
-  "sizeBytes": 1412463,
-  "sha256": "9a22da9b3fd0cace62a023a6c2749b9821c62059d65af979caa01b391fb86485",
-  "releaseNotes": "JARVIS V1.3.3 — Stability fixes: explicit flashlight ON/OFF with Android state confirmation, runtime permission dialogs and granted-state feedback, voice overlap noise filtering with pre-roll. Existing memory, Gemini audio format/playback, settings, signing and updater retained.\n",
-  "apkUrl": "https://github.com/sigm8212-afk/JARVIS-Updates/releases/download/jarvis-12/JARVIS.apk",
+  "sizeBytes": 1416503,
+  "sha256": "87b54cec4c887d4e018b617649b1bade0dc8efd4b69069f84375eeb1e5694ff7",
+  "releaseNotes": "JARVIS V1.3.4 — Master Voice: Gemini server VAD first, continuous full-duplex microphone streaming, server-confirmed interruption and stale audio rejection, natural pauses, safer Stop/Start, automatic compatibility fallback. Existing personal memory, identity, flashlight, permissions, signing and updater preserved. Device test required.\n",
+  "apkUrl": "https://github.com/sigm8212-afk/JARVIS-Updates/releases/download/jarvis-13/JARVIS.apk",
   "signerSha256": [
     "23a680fa3b644a3795700894a4a4f25b09736699b806cdc77928efbde7e8a819"
   ]
