@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "packageName": "com.jarvis.voice",
-  "versionCode": 11,
-  "versionName": "1.3.2",
+  "versionCode": 12,
+  "versionName": "1.3.3",
   "minSdk": 26,
-  "sizeBytes": 1408575,
-  "sha256": "974d2399ef3196c2d009af6db85291abc6e38ae28bb1c15858482c904d02c6cd",
-  "releaseNotes": "JARVIS V1.3.2: Settings and Permissions, Live startup audio verification and model fallback, fresh update manifest checks. Existing audio capture, playback, interruption and memory retained.\n",
-  "apkUrl": "https://github.com/sigm8212-afk/JARVIS-Updates/releases/download/jarvis-11/JARVIS.apk",
+  "sizeBytes": 1412463,
+  "sha256": "9a22da9b3fd0cace62a023a6c2749b9821c62059d65af979caa01b391fb86485",
+  "releaseNotes": "JARVIS V1.3.3 — Stability fixes: explicit flashlight ON/OFF with Android state confirmation, runtime permission dialogs and granted-state feedback, voice overlap noise filtering with pre-roll. Existing memory, Gemini audio format/playback, settings, signing and updater retained.\n",
+  "apkUrl": "https://github.com/sigm8212-afk/JARVIS-Updates/releases/download/jarvis-12/JARVIS.apk",
   "signerSha256": [
     "23a680fa3b644a3795700894a4a4f25b09736699b806cdc77928efbde7e8a819"
   ]
