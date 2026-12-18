@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "packageName": "com.jarvis.voice",
+  "versionCode": 8,
+  "versionName": "1.2.5",
+  "minSdk": 26,
+  "sizeBytes": 1395887,
+  "sha256": "9f8372ffc63f7302fcc48871ce5026a6e7f3ee5ee38e564a9adb8cebec65abd1",
+  "releaseNotes": "First JARVIS Online Update - V1.2.5\n",
+  "apkUrl": "https://github.com/sigm8212-afk/JARVIS-Updates/releases/download/jarvis-8/JARVIS.apk",
+  "signerSha256": [
+    "23a680fa3b644a3795700894a4a4f25b09736699b806cdc77928efbde7e8a819"
+  ]
+}
